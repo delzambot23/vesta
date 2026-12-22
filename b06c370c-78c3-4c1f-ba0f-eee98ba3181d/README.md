@@ -1,5 +1,7 @@
 # Vesta HvH patch
 
+I AM NOT RESPONSIBLE FOR ANY DAMAGES CAUSED BY THIS (NOT KNOWN FAULTY) FIX MADE BY AN AI!!!
+
 Anti-aim, resolver, backtrack, target priority.
 
 ## Apply
