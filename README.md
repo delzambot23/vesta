@@ -176,7 +176,7 @@ Open a section only when you need its settings.
 | [`Full legit`](configs/full-legit.cfg) | Legit Sync ESP and basic assistance without additional hidden information. |
 | [`Legit`](configs/legit.cfg) | Wall information and a basic trigger configuration for playing against WH. |
 | [`Semi rage`](configs/semi-rage.cfg) | Seed Trigger and aggressive settings, including deterministic jump shots. |
-
+| [`HvH (Hack vs Hack)`](configs/hvh.cfg) | Aggressive settings, made for those who want to play HvH or get annoyed at other for cheating. |
 Download a profile and import it from **Misc → Configs**.
 
 ## Official builds
